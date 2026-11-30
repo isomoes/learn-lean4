@@ -212,6 +212,8 @@ A spine ordered for a **math learner**. Each phase has a goal, primary resource(
 
 > Optional follow-on games (same site, save for after the basics click): **Set Theory Game** (Velleman), **Robo/Scribble** (Zibrowius), **Logic Game**, **Knights and Knaves**. Topic-specific ones (**Real Analysis Game**, **Linear Algebra Game**) are best saved until you're comfortable with tactics.
 
+After Addition World, predict which of `n + 0 = n` and `0 + n = n` closes with `rfl` for a variable `n : Nat` in core Lean. The [TheoremOS browser replay](https://app.theoremos.top/practice.html?lang=en) shows the saved checker output and the repair with `Nat.zero_add`. It is free to view without an account.
+
 ### Phase 2 — The Mechanics of Proof (Math 2001)
 
 | | |
